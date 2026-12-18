@@ -10,7 +10,7 @@ def get_args():
   #parser.add_argument("-n", "--name", help="The name of the feature(s)", default = "placeholder")
   parser.add_argument("-k", nargs='+', help="Kmer size(s). Default of 31", default = 31)
   parser.add_argument("-f", nargs='+', help="A consensus sequence or single occurence for your feature(s) of interest", required = True)
-  parser.add_argument("-bed", nargs='+', help="The bed file(s) with coordinates for your feature in the reference genome. Required if no_uniq is not set.")
+  parser.add_argument("-bed", nargs='+', help="The bed file(s) with coordinates to ignore on the chromosome to normalize to. Required if no_uniq is not set.")
   parser.add_argument("-r", help="The directory containing reads to be CN assessed", required = True)
   parser.add_argument("-g", nargs='+', help="The reference genome to use", required = True)
   parser.add_argument("--gzip", action='store_true', default=False)
